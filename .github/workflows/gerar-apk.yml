@@ -1,4 +1,4 @@
-https://s.shopee.com.br/5fqY3DEi1Nname: Gerar APK do MOTORA NO AZUL
+name: Gerar APK do MOTORA NO AZUL
 on:
   push:
     branches: [main]
@@ -169,4 +169,3 @@ jobs:
           path: MOTORA-NO-AZUL.apk
           if-no-files-found: error
           retention-days: 14
-
